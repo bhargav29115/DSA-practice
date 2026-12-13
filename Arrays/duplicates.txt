@@ -1,0 +1,10 @@
+the brute force approach is tahe a set
+set<int>s;
+s.insert(i):-insert elements into s 
+so all duplicates will be gone 
+next k=0
+for(int i : s){
+    nums[k]=i;
+    k++;
+}
+return k;
